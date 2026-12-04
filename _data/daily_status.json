@@ -34,17 +34,15 @@
     },
     {
       "date": "2026-12-02",
-      "generation_state": "incomplete",
+      "generation_state": "generated",
       "publication_state": "published",
-      "selected_events": 1,
-      "attempts": 1,
-      "errors": [
-        "1 条候选内容分析失败"
-      ],
-      "updated_at": "2026-12-02T21:45:09.060000+00:00",
+      "selected_events": 2,
+      "attempts": 2,
+      "errors": [],
+      "updated_at": "2026-12-04T13:34:21.805638+00:00",
       "window_since": "2026-12-01T08:00:00+08:00",
       "cutoff_at": "2026-12-02T08:00:00+08:00",
-      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/46976964617",
+      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/47344890406",
       "notes": [],
       "has_article": true,
       "article_is_current": true,
