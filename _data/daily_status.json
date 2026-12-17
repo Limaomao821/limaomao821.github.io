@@ -1,18 +1,34 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "generation_state": "generated",
+      "publication_state": "published",
+      "selected_events": 1,
+      "attempts": 1,
+      "errors": [],
+      "updated_at": "2026-12-17T06:08:13.284938+00:00",
+      "window_since": "2026-12-16T08:00:00+08:00",
+      "cutoff_at": "2026-12-17T08:00:00+08:00",
+      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/49988785333",
+      "notes": [],
+      "has_article": true,
+      "article_is_current": true,
+      "article_url": "/ai-compiler/daily/2026/12/17/ai-compiler-daily.html"
+    },
+    {
       "date": "2026-12-16",
-      "generation_state": "incomplete",
+      "generation_state": "failed",
       "publication_state": "not_required",
       "selected_events": 0,
-      "attempts": 1,
+      "attempts": 2,
       "errors": [
-        "数据源 arxiv-ai-compiler 采集失败：HTTP 429 while requesting export.arxiv.org"
+        "digest narratives must contain every supplied event ID exactly once"
       ],
-      "updated_at": "2026-12-16T11:50:14.276084+00:00",
+      "updated_at": "2026-12-17T06:11:38.709028+00:00",
       "window_since": "2026-12-15T08:00:00+08:00",
       "cutoff_at": "2026-12-16T08:00:00+08:00",
-      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/49789260523",
+      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/49988785333",
       "notes": [],
       "has_article": false,
       "article_is_current": false,
