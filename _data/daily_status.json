@@ -1,6 +1,24 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "generation_state": "incomplete",
+      "publication_state": "pending",
+      "selected_events": 0,
+      "attempts": 1,
+      "errors": [
+        "arxiv-ai-compiler: HTTP 429 while requesting export.arxiv.org"
+      ],
+      "updated_at": "2026-12-23T06:16:21.817455+00:00",
+      "window_since": "2026-12-22T08:00:00+08:00",
+      "cutoff_at": "2026-12-23T08:00:00+08:00",
+      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/51263502728",
+      "notes": [],
+      "has_article": false,
+      "article_is_current": false,
+      "article_url": null
+    },
+    {
       "date": "2026-12-22",
       "generation_state": "no_updates",
       "publication_state": "not_required",
