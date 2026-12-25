@@ -1,6 +1,22 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "generation_state": "generated",
+      "publication_state": "published",
+      "selected_events": 2,
+      "attempts": 1,
+      "errors": [],
+      "updated_at": "2026-12-25T06:27:11.739888+00:00",
+      "window_since": "2026-12-24T08:00:00+08:00",
+      "cutoff_at": "2026-12-25T08:00:00+08:00",
+      "run_url": "https://github.com/Limaomao821/ai-compiler-daily/actions/runs/51738925457",
+      "notes": [],
+      "has_article": true,
+      "article_is_current": true,
+      "article_url": "/ai-compiler/daily/2026/12/25/ai-compiler-daily.html"
+    },
+    {
       "date": "2026-12-24",
       "generation_state": "no_updates",
       "publication_state": "not_required",
